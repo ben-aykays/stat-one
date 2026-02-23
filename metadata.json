@@ -1,0 +1,5 @@
+{
+  "name": "Stat One Urgent Care Center",
+  "description": "High-conversion medical website for Stat One Urgent Care with AI Chatbot integration.",
+  "requestFramePermissions": ["geolocation"]
+}
